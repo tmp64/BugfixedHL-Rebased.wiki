@@ -8,4 +8,6 @@
 | mp_bunnyhop | 0/**1** | Enable (default) or disable bunnyhop.<br>0 max speed is clamped to 350 to prevent bunnyhop. This is default HL behaviour.<br>1 max speed is clamped to 2000, thus allowing bunnyhop. |
 | mp_selfgauss | **0**/1/2 | Enable (default) or disable selfgauss. Value 2 disables all selfgauss damage, while 1 only blocks direct selfhits. <br>It is recommended to disable selfgauss due to it being extremely annoying. | 
 | mp_falldamage | **0**/1/2 | 0: deal 10 hp of damage on fall<br>1: deal damage proportional to speed (like in singleplayer)<br>2: no fall damage |
-
+| mp_teamspawn | **0**/1 | When teamplay is enabled, players will be spawned on team spawns if the map has them. |
+| mp_weaponbox_time | -1/0/seconds (120) | Dead player's weapons will stay for this many seconds, 0 disables them, -1 forever. |
+| mp_weapondrop_time | **0** | Manually dropped weapons (using command `drop`) will stay for this many seconds, 0 forever. |
