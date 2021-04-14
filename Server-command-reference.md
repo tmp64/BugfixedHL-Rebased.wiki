@@ -11,3 +11,4 @@
 | mp_teamspawn | **0**/1 | When teamplay is enabled, players will be spawned on team spawns if the map has them. |
 | mp_weaponbox_time | -1/0/seconds (120) | Dead player's weapons will stay for this many seconds, 0 disables them, -1 forever. |
 | mp_weapondrop_time | **0** | Manually dropped weapons (using command `drop`) will stay for this many seconds, 0 forever. |
+| mp_hidecorpses | **0**/1 | Disables player corpses. If changed mid-game, existing corpses won't be removed. |
