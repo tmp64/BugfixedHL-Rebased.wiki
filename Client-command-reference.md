@@ -19,9 +19,12 @@
 | Command | Values | Comment |
 | --- | --- | --- |
 | +ljump | - | Issue long jump action to the server, that is +duck and +jump combination<br>*Needs to be bound to a key.*|
-| +bhop | - | Issue +jump action when the floor is touched, it is issued at exact frame so you will not loose any speed if compared to other ways of doing bunny hop.<br>*Needs to be bound to a key.*|
+| ~~+bhop~~ | - | **Removed!** Use `cl_autojump 1` instead.<br>Issue +jump action when the floor is touched, it is issued at exact frame so you will not loose any speed if compared to other ways of doing bunny hop.<br>*Needs to be bound to a key.*|
+| +ducktap | - | When bound to a key and held, issues crouching exact frame that ground was touched. Allows maintaining high speed without jumping. |
 | cl_bhopcap | 0/1/**2** | Enables/disable bhop speed limit. Value 2 detects it automatically to match the server. |
 | cl_jumptype| 0/**1** | Enables/disables decent jump. If 1, jump command will always be sent on exact frame the ground was hit, helps with manual bhopping. |
+| cl_autojump | **0**/1 | When +jump (spacebar) is held, issue +jump action when the floor is touched, it is issued at exact frame so you will not loose any speed if compared to other ways of doing bunny hop. |
+| cl_autojump_priority | **0**/1 | If enabled, autojump takes priority over ducktap. |
 
 
 ## Model enforcement
@@ -51,9 +54,11 @@
 | hud_scores | **0**/number of lines | Maximum number of lines for on-screen HUD scoreboard, 0 to disable |
 | hud_scores_pos | X Y (30 50) | Position of on-screen scoreboard |
 | hud_speedometer | **0**/1 | Enables/disables speedometer on the bottom of the screen |
+| hud_speedometer_below_cross | **0**/1 | Move speedometer to below the crosshair |
 | hud_takesshots | **0**/1 | Whether or not to automatically take screenshots at the end of a round |
 | hud_timer | **0**/1/2/3 | Enable/disable show of timer in hud.<br>Timer has three modes:<br>**0** will turn timer off,<br>**1** will show time left on current map,<br>**2** will show time passed on current map,<br>**3** will show your PC local time.<br>Timer will get map time limit directly from server rules, so it will work on most servers.<br>It will not work on some servers where paranoid admins removed server rules.<br>Also it will not display left time if there is no time limit on server. |
 | hud_weapon | **0**/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
+| hud_rainbow | **0**/1 | Enables [Rainbow HUD](https://github.com/YaLTeR/OpenAG/pull/100). See the link for demonstration and cvars. |
 
 
 ### Chat
