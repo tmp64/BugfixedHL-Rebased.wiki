@@ -32,8 +32,8 @@
 | --- | --- | --- |
 | forcemodel | \<slot number or player name\> [model name] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Model name, if specified, will be used for model replacement on given player. If empty, will reset model replacement. |
 | forcecolors | \<slot number or player name\> [top and bottom colors] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Top and bottom colors, for example "90 30" (could be used without quotes too). If specified, will be used for colors replacement on given player. If empty, will reset colors replacement. |
-| cl_forceemenymodels | "model1;<br>model2..." | List of models for replacing enemy models.<br>If you don't like various custom player models that servers likes to upload you can use `cl_forceemenymodels "zombie;scientist;robo;recon;hgrunt;helmet;gordon;gman;gina;barney"` to force using of default model. |
-| cl_forceemenycolors | "color1 color2"<br>*E.g. "90 30"* | Top and bottom colors for enemy colors replacing. |
+| cl_forceenemymodels | "model1;<br>model2..." | List of models for replacing enemy models.<br>If you don't like various custom player models that servers likes to upload you can use `cl_forceenemymodels "zombie;scientist;robo;recon;hgrunt;helmet;gordon;gman;gina;barney"` to force using of default model. |
+| cl_forceenemycolors | "color1 color2"<br>*E.g. "90 30"* | Top and bottom colors for enemy colors replacing. |
 | cl_forceteammatesmodel | "model1;<br>model2..." | List of models for replacing teammates models. |
 | cl_forceteammatescolors | "color1 color2" | Top and bottom colors for teammates colors replacing. |
 
