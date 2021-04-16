@@ -50,7 +50,6 @@
 | hud_draw | 0.0 - 1.0 | Opacity of the HUD, 0 disables it |
 | hud_drawhistory_time | seconds (5) | How long should ammo history stay up for in seconds |
 | hud_nextmap | 0/1/2 | Enable/disable nextmap show in the hud on the map end.<br>**0** turn off nextmap show in hud.<br>**1** show nextmap for about 30 seconds starting from 60 till the end.<br>**2** show nextmap last 60 seconds of the map. |
-| hud_saytext | 0/**1** | Enable/disable the chat. |
 | hud_scores | **0**/number of lines | Maximum number of lines for on-screen HUD scoreboard, 0 to disable |
 | hud_scores_pos | X Y (30 50) | Position of on-screen scoreboard |
 | hud_speedometer | **0**/1 | Enables/disables speedometer on the bottom of the screen |
@@ -64,6 +63,7 @@
 ### Chat
 | Command | Values | Comment |
 | --- | --- | --- |
+| hud_saytext | 0/**1** | Enable/disable the chat. |
 | hud_saytext_sound | 0/**1** | Play a sound on new chat message |
 | hud_saytext_time | seconds (12) | How long for new messages should stay on the screen |
 | cl_mute_all_comms | 0/**1** | If 1, then all communications from a player will be blocked when that player is muted, including chat messages. |
