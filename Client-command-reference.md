@@ -58,6 +58,8 @@
 | hud_timer | **0**/1/2/3 | Enable/disable show of timer in hud.<br>Timer has three modes:<br>**0** will turn timer off,<br>**1** will show time left on current map,<br>**2** will show time passed on current map,<br>**3** will show your PC local time.<br>Timer will get map time limit directly from server rules, so it will work on most servers.<br>It will not work on some servers where paranoid admins removed server rules.<br>Also it will not display left time if there is no time limit on server. |
 | hud_weapon | **0**/1 | Enable/disable displaying sprite of currently selected weapon. Default off. |
 | hud_rainbow | **0**/1 | Enables [Rainbow HUD](https://github.com/YaLTeR/OpenAG/pull/100). See the link for demonstration and cvars. |
+| hud_deathnotice_color "255 80 0" | "R G B" | Color of death notice sprite |
+| hud_deathnotice_color_tk "10 240 10" | "R G B" | Color of death notice teamkill sprite |
 
 
 ### Chat
@@ -96,6 +98,7 @@
 | cl_cross_outline_thickness | pixels | Thickness of the outline. |
 | cl_cross_dot | 0/1 | Whether or not show a dot in the middle. |
 | cl_cross_t | 0/1 | If 1, changes crosshair from + to T. |
+| cl_cross_zoom | 0/1/**2** | Zoomed crosshair mode: sprite, custom, both |
 
 
 ## Game results
