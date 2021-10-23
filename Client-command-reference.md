@@ -27,7 +27,7 @@
 | cl_autojump_priority | **0**/1 | If enabled, autojump takes priority over ducktap. |
 
 
-## Model enforcement
+## Models
 | Command | Values | Comment |
 | --- | --- | --- |
 | forcemodel | \<slot number or player name\> [model name] | Slot number (can be seen in status command output in first column, range is from 1 to 32.<br>Model name, if specified, will be used for model replacement on given player. If empty, will reset model replacement. |
@@ -36,11 +36,22 @@
 | cl_forceenemycolors | "color1 color2"<br>*E.g. "90 30"* | Top and bottom colors for enemy colors replacing. |
 | cl_forceteammatesmodel | "model1" | A model for replacing teammates models. |
 | cl_forceteammatescolors | "color1 color2" | Top and bottom colors for teammates colors replacing. |
+| cl_righthand | **0**/1 | Show the weapon in left hand |
+| cl_viewmodel_ofs_right | inches **(0)** | Viewmodel right offset |
+| cl_viewmodel_ofs_forward | inches **(0)** | Viewmodel forward offset |
+| cl_viewmodel_ofs_up | inches **(0)** | Viewmodel up offset |
+| cl_viewmodel_fov | degrees or **0** | Sets the field-of-view for the viewmodel |
+| cl_bob_angled | **0**/1 | Enables the angled weapon viewmodel bobbing |
+| cl_rollangle | degrees or **0** | Max viewroll angle |
+| cl_rollspeed | float **(200)** | Max viewroll speed |
+| cl_viewmodel_hltv | bitfield **(0)** | Disables animations of the viewmodel<br>   0 - nothing is disabled<br>  +1 - disables idle animations<br>  +2 - disables equip animations<br>  +4 - disables shooting animations<br>  +8 - disables reload animations<br>   7 - disables all above but reloading<br>  15 - disables all listed above |
+| cl_noshells | **0**/1 | Disables shells ejected from weapons when firing |
 
 
 ## HUD
 | Command | Values | Comment |
 | --- | --- | --- |
+| hud_client_renderer |	0/**1** | Enable client-side HUD sprite rendering (improves clarity of sprites) |
 | hud_centerid | **0**/1 | Show other players' names in the middle of the screen |
 | hud_color "255 160 0" | "R G B" | Color of hud elements in RGB format. Used for all elements, but health, armor and ammo. |
 | hud_color1 "0 255 0"<br>hud_color2 "255 160 0"<br>hud_color3 "255 96 0" | "R G B" | Colors of health and armor in RGB format.<br>hud_color1 used for value >= 90, hud_color2 for 50 <= value < 90 and hud_color3 for 25 < value < 50.<br>Also hud_color3 is used for armor value <= 25. Health for values <= 25 draws in red (can't be changed via cvars). |
@@ -60,6 +71,10 @@
 | hud_rainbow | **0**/1 | Enables [Rainbow HUD](https://github.com/YaLTeR/OpenAG/pull/100). See the link for demonstration and cvars. |
 | hud_deathnotice_color "255 80 0" | "R G B" | Color of death notice sprite |
 | hud_deathnotice_color_tk "10 240 10" | "R G B" | Color of death notice teamkill sprite |
+| hud_jumpspeed | **0**/1 | Show the speed at the moment of the last jump |
+| hud_jumpspeed_below_cross | **0**/1 | Move jumpspeed to below the crosshair |
+| hud_deathnotice_vgui | 0/**1** | Use VGUI deathnotice panel |
+| hud_deathnotice_time_self | seconds **(12)** | How long should your death notices stay up for |
 
 
 ### Chat
