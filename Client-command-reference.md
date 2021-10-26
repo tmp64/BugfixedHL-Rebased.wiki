@@ -13,6 +13,7 @@
 | cl_killsound | 0/**1** | Play a bell sound on kill |
 | default_fov | degrees (90) | Default horizontal field of view. Doesn't scale with monitor width, it's recommended to set it to 105-115 for wide screens (16:9, 16:10). |
 | about | - | Prints information about client library. |
+| bhl_validate_files | - | Validates the integrity of BugfixedHL files. |
 
 
 ## Movement
@@ -25,6 +26,7 @@
 | cl_jumptype| 0/**1** | Enables/disables decent jump. If 1, jump command will always be sent on exact frame the ground was hit, helps with manual bhopping. |
 | cl_autojump | **0**/1 | When +jump (spacebar) is held, issue +jump action when the floor is touched, it is issued at exact frame so you will not loose any speed if compared to other ways of doing bunny hop. |
 | cl_autojump_priority | **0**/1 | If enabled, autojump takes priority over ducktap. |
+| bhop_reset | - | Resets BHop auto-detection. Use if it was detected incorrectly (e.g. due to lag). |
 
 
 ## Models
