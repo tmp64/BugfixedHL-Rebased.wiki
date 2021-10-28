@@ -6,4 +6,5 @@
   - [Command reference](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Client-command-reference)
 - **Server**
   - [Command reference](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Server-command-reference)
+  - [HTML and Unicode MOTD](https://github.com/tmp64/BugfixedHL-Rebased/wiki/HTML-and-Unicode-MOTD)
   - [Server API](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Server-API)
