@@ -1,8 +1,19 @@
 BugfixedHL client and server supports three types of MOTD. On the server, all of them are *optional*.
 
-- Text MOTD: it is sent to vanilla clients via MOTD user message. The contents are read from `motdfile` (default: `motd.txt`).
-- Unicode MOTD: it is sent to clients that support Unicode via MOTD user message. The contents are read from `motdfile_unicode` (default: `motd_unicode.txt`).
-- HTML MOTD: it is sent to clients that support HTML via HtmlMOTD user message. The contents are read from `motdfile_html` (default: `motd.html`).
+- **Text MOTD**  
+  File: `motdfile` (default: `motd.txt`).  
+  Encoding: Windows−1252.  
+  Remarks: Some clients may replace the fonts or interpret it as UTF-8.  
+  *Don't rely on anything but ASCII (English language).*
+
+- **Unicode MOTD**  
+  File: `motdfile_unicode` (default: `motd_unicode.txt`).  
+  Encoding: UTF-8.  
+  Remarks: BugfixedHL doesn't support characters outside the Unicode Basic Multilingual Plane.
+
+- HTML MOTD  
+  File: `motdfile_html` (default: `motd.html`).  
+  Encoding: UTF-8.  
 
 However, the last two types require some server configuration changes.
 
