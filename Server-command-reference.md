@@ -12,3 +12,6 @@
 | mp_weaponbox_time | -1/0/seconds (120) | Dead player's weapons will stay for this many seconds, 0 disables them, -1 forever. |
 | mp_weapondrop_time | **0** | Manually dropped weapons (using command `drop`) will stay for this many seconds, 0 forever. |
 | mp_hidecorpses | **0**/1 | Disables player corpses. If changed mid-game, existing corpses won't be removed. |
+| sv_bhl_query_vars | **0**/1 | Enable querying of client capability and version cvars. |
+| sv_bhl_query_wait_for_id | **0**/1 | Wait for a valid SteamID before querying. |
+| sv_bhl_defer_motd | **0**/1 | Wait for client cvars before sending the MOTD. Requires sv_bhl_query_vars 1. |
