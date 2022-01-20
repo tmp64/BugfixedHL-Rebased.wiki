@@ -40,8 +40,18 @@ If you have custom game menu, make a backup of *resources/GameMenu.res* as it wi
 
 ## 4.1. Installation for 8xxx (Steam)
 
-1. Open game installation directory (where *hl.exe* is).
-2. Make sure you've made all backups. Extract *valve_addon* to that directory. Replace any conflicting files.
+1. Open game installation directory (where *hl.exe* and *valve* are).
+2. Make sure you've made all backups. Extract *valve_addon* to that directory, next to *valve*.
+   ```
+   Half-Life
+   ├── valve
+   ├── valve_addon
+   ├── valve_hd
+   ├── hl.exe
+   ├── hl_linux
+   ├── ...
+   ```
+   Replace any conflicting files (you've made backups, right?)
 3. Start the game, go to the video options menu and enable "Allow custom addon content".
 4. Restart the game. You can use `about` command to check if BHL was installed.
 
