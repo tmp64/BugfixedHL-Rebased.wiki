@@ -14,6 +14,7 @@
 | default_fov | degrees (90) | Default horizontal field of view. Doesn't scale with monitor width, it's recommended to set it to 105-115 for wide screens (16:9, 16:10). |
 | about | - | Prints information about client library. |
 | bhl_validate_files | - | Validates the integrity of BugfixedHL files. |
+| showtriggers | **0**/1 | Shows trigger brushes on the listen server. |
 
 
 ## Movement
@@ -77,6 +78,14 @@
 | hud_jumpspeed_below_cross | **0**/1 | Move jumpspeed to below the crosshair |
 | hud_deathnotice_vgui | 0/**1** | Use VGUI deathnotice panel |
 | hud_deathnotice_time_self | seconds **(12)** | How long should your death notices stay up for |
+| hud_strafeguide | **0**/1 | Enable strafing HUD |
+| hud_strafeguide_zoom | float (**1**) | Changes zoom for the strafing HUD |
+| hud_strafeguide_height | pixels/**0** | Changes height for the strafing HUD |
+| hud_strafeguide_size | pixels/**0** | Changes size for the strafing HUD |
+| cl_hide_center_messages | **0**/1 | Hide the center messages, useful when recording HLKZ movies |
+| cl_draw_deathnotices_always | **0**/1 | Display the kill feed even when hud_draw is 0. Useful when recording frag movies |
+| cl_draw_messages_always | **0**/1 | Display the server messages even when hud_draw is 0. Useful when recording HLKZ movies |
+
 
 
 ### Chat
