@@ -76,6 +76,8 @@
 | hud_deathnotice_color_tk "10 240 10" | "R G B" | Color of death notice teamkill sprite |
 | hud_jumpspeed | **0**/1 | Show the speed at the moment of the last jump |
 | hud_jumpspeed_below_cross | **0**/1 | Move jumpspeed to below the crosshair |
+| hud_menu_fkeys | 0/**1** | EnaUse keys F1-F10 in the menus. Default on. |
+| hud_menu_fkeys_cooldown | seconds (**1.5**) | Cooldown of F1-F10 keys after the menu closes. Default: 1.5 s. |
 | hud_deathnotice_vgui | 0/**1** | Use VGUI deathnotice panel |
 | hud_deathnotice_time_self | seconds **(12)** | How long should your death notices stay up for |
 | hud_strafeguide | **0**/1 | Enable strafing HUD |
@@ -104,7 +106,7 @@
 | hud_scoreboard_showsteamid | 0/**1** | Shows/hides SteamIDs in the scoreboard. |
 | hud_scoreboard_showeff | 0/**1** | Shows/hides efficiency in the scoreboard. |
 | hud_scoreboard_effpercent | 0/**1** | Sets whether or not efficiency will be displayed in percents |
-| hud_scoreboard_efftype | **0**/1 | Selects efficiency calculation formula.<br>**0**: Kills / Deaths<br>**1**: Kills / (Deaths + 1) |
+| hud_scoreboard_efftype | **0**/1 | Selects efficiency calculation formula.<br>**0**: Kills / Deaths<br>**1**: Kills / (Deaths + 1)<br>**2**: Kills / (Kills + Deaths) |
 | hud_scoreboard_showloss | 0/**1** | Shows/hides loss value in the scoreboard. |
 | hud_scoreboard_size | **0**/1/2 | Changes how tall should scoreboard rows be.<br>**0**: automatic based on whether or not all players can fit on the screen. (default).<br>**1**: always large.<br>**2**: always compact. |
 | hud_scoreboard_spacing_normal | **0**/pixels | Height of rows for normal (large) mode. |
