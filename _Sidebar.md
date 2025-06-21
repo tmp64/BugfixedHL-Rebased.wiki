@@ -1,6 +1,7 @@
 - **General**
   - [Home page](https://github.com/tmp64/BugfixedHL-Rebased/wiki/)
   - [Installation guide](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Installation)
+  - [Compiling guide](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Compiling-guide)
 - **Client**
   - [Screenshots](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Screenshots)
   - [Command reference](https://github.com/tmp64/BugfixedHL-Rebased/wiki/Client-command-reference)
