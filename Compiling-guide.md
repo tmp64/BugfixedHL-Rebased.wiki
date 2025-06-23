@@ -80,7 +80,7 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 2. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
 3. Open CMake GUI
 4. Set "Where is the source code:" to path to BugfixedHL-Rebased folder
-5. Set "Preset" to "user-debug"
+5. Set "Preset" to "user-debug-vs2022"
 6. Press "Configure"
 7. Press "Generate"
 8. Press "Open Project"
@@ -91,9 +91,7 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 3. Configure the CMake preset:
    1. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
    2. (On Linux) Find line `"inherits": ["vcpkg-windows"],` and replace `vcpkg-windows` with `vcpkg-linux`
-   3. Remove line `"generator": "Visual Studio 17 2022",`
-   4. Remove line `"architecture": "Win32",`
-4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user-debug`
+4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user-debug-vscode`
 5. Wait for configuration to end.
 6. Press Ctrl+Shift+P and run "CMake: Build"
 
