@@ -22,22 +22,18 @@ You can use VS Code on Linux or on Windows (but on Windows, Visual Studio is eas
 **VS Code and extensions**
 
 1. [VS Code](https://code.visualstudio.com)
-2. [clangd extension](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd)
-3. [CMake Tools extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
-4. [CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
+2. [CMake Tools extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools)
+3. **Windows:**
+   1. [C++ extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools)
+4. **Linux:**
+   1. [clangd extension](https://marketplace.visualstudio.com/items?itemName=llvm-vs-code-extensions.vscode-clangd)
+   2. [CodeLLDB extension](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb)
 
 **Windows build tools**
 1. [Visual Studio 2022 Build Tools or newer](https://visualstudio.microsoft.com/vs/community/)
    - Make sure to install "Desktop development with C++" workload
    - If you have Community/Professional/Enterprise already installed, you don't need this.
-2. [Ninja build system](https://github.com/ninja-build/ninja/releases)
-   1. Download ninja-win.zip
-   2. Create a new folder somewhere and extract `ninja.exe` to that folder
-   3. Open Windows PowerShell
-   4. In the next command, replace `C:\ninja` with the path to your ninja folder. Then run it.
-      ```pwsh
-      [Environment]::SetEnvironmentVariable("Path", "${env:Path};C:\ninja", "User")
-      ```
+
 **Linux build tools**
 1. GCC 9 or newer
 2. Ninja build system
@@ -80,7 +76,7 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 2. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
 3. Open CMake GUI
 4. Set "Where is the source code:" to path to BugfixedHL-Rebased folder
-5. Set "Preset" to "user-debug-vs2022"
+5. Set "Preset" to "user-debug-windows"
 6. Press "Configure"
 7. Press "Generate"
 8. Press "Open Project"
@@ -88,12 +84,23 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 ### Configuring for VS Code
 1. Open the cloned BugfixedHL-Rebased folder in VS Code
 2. In `.vscode`, there are files named `*.example.json`. Copy them and rename them to `*.json`
-3. Configure the CMake preset:
-   1. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
-   2. (On Linux) Find line `"inherits": ["vcpkg-windows"],` and replace `vcpkg-windows` with `vcpkg-linux`
-4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user-debug-vscode`
+3. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
+4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user-debug-windows` or `user-debug-linux`
 5. Wait for configuration to end.
 6. Press Ctrl+Shift+P and run "CMake: Build"
+
+### Automatic deployment
+If you want to automatically install the compiled BugfixedHL into your game:
+
+1. Open `_build/user-debug-windows` or `_build/user-debug-linux`
+2. To install client:
+   1. Create file `PublishPathClient.txt`
+   2. Put path to `Half-Life/valve_addon`. Don't add `cl_dll`, it will be added automatically. All BHL files will be installed (including resources).
+3. To install server:
+   1. Create file `PublishPathServer.txt`
+   2. Put path to `Half-Life/valve_addon` or to `HLDS/valve`.
+
+You can put multiple paths if needed.
 
 ### Compiling
 **Visual Studio:**  
