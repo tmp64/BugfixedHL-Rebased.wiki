@@ -98,6 +98,9 @@ If you want to switch between Debug and Release:
    ![image](https://github.com/user-attachments/assets/9b57c80d-649e-48c6-bf32-5041192bd665)
 
 ### Automatic deployment
+> [!WARNING]
+> This will copy BHL resources and **may overwrite custom files!**
+
 If you want to automatically install the compiled BugfixedHL into your game:
 
 1. Open `_build/user-debug-windows` or `_build/user-debug-linux`
