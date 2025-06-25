@@ -6,7 +6,7 @@ This page explains how to compile BugfixedHL-Rebased from the source code.
 ### General
 Those are required to be installed on all platforms (Windows and Linux).
 
-1. [CMake 3.25 or newer](https://cmake.org/download/)
+1. [CMake 3.30 or newer](https://cmake.org/download/)
 2. [Git](https://git-scm.com/downloads)
 3. [Python 3.8 or newer](https://www.python.org/)
 
@@ -76,7 +76,7 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 2. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
 3. Open CMake GUI
 4. Set "Where is the source code:" to path to BugfixedHL-Rebased folder
-5. Set "Preset" to "user-debug-windows"
+5. Set "Preset" to "user"
 6. Press "Configure"
 7. Press "Generate"
 8. Press "Open Project"
@@ -85,9 +85,17 @@ accessed using `VCPKG_ROOT` environment variable. To do that, follow the steps b
 1. Open the cloned BugfixedHL-Rebased folder in VS Code
 2. In `.vscode`, there are files named `*.example.json`. Copy them and rename them to `*.json`
 3. Copy `CMakeUserPresets.example.json` file and rename it to `CMakeUserPresets.json`
-4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user-debug-windows` or `user-debug-linux`
+4. Press Ctrl+Shift+P and run "CMake: Configure". When prompted for preset, select `user`
 5. Wait for configuration to end.
 6. Press Ctrl+Shift+P and run "CMake: Build"
+
+**Selecting configuration**
+
+If you want to switch between Debug and Release:
+1. Open "CMake" panel:     
+   ![image](https://github.com/user-attachments/assets/251f2bb6-690d-4553-9d8e-766fb5c76e42)
+2. Change build preset:  
+   ![image](https://github.com/user-attachments/assets/9b57c80d-649e-48c6-bf32-5041192bd665)
 
 ### Automatic deployment
 If you want to automatically install the compiled BugfixedHL into your game:
