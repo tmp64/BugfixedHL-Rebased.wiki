@@ -71,7 +71,8 @@ Server
    Follow the download instructions for client but download server archive.
 
 2. Extract contents of *valve_addon* directory into *valve*.
-3. Check that the server starts and `aghl.ru` convar is present and contains version of BHL.
+3. If you use Metamod-P on Linux, you must add `+localinfo mm_gamedll dlls/hl.so` to server launch options. Metamod-P incorrectly parses new ELF files and can't find the .so automatically.
+4. Check that the server starts and `aghl.ru` convar is present and contains version of BHL.
    
    If you get a `CXXABI_1.3.8` error, you should try to delete *libstdc++.so.6* from the server root.
    That will make the server use *libstdc++.so.6* from the system, so make sure you have 32-bit libraries installed. 
@@ -82,4 +83,4 @@ Server
    apt update
    apt install libc6:i386 libstdc++6:i386
    ```
-3. Configure the server. You can find list of convars in the wiki.
+5. Configure the server. You can find list of convars in the wiki.
